@@ -1,0 +1,41 @@
+/* Робимо контейнер гнучким */
+body {
+    background: linear-gradient(45deg, #ee0979, #ff6a00); /* Яскравий фон */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lviv-gallery {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    
+    /* Ефект скла */
+    background: rgba(255, 255, 255, 0.1); /* Напівпрозорий білий */
+    backdrop-filter: blur(15px);          /* Розмиття фону за блоком */
+    -webkit-backdrop-filter: blur(15px);   /* Підтримка для Safari */
+    
+    /* Тонка рамка та тінь для об'єму */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+
+
+/* Налаштовуємо самі картинки */
+.lviv-gallery img {
+    width: 350px;           /* Фіксуємо однакову ширину */
+    height: 450px;          /* Фіксуємо висоту */
+    object-fit: cover;      /* Обрізає зайве, щоб фото не розтягувалися як гума */
+    border-radius: 12px;    /* Закруглені кути */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Красива тінь */
+    transition: 0.3s;       /* Ефект плавного збільшення */
+}
+
+/* Маленький бонус: ефект при наведенні мишкою */
+.lviv-gallery img:hover {
+    transform: scale(1.05);
+}
